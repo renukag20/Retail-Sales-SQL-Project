@@ -137,18 +137,4 @@ Data validation
 
 Cleaning
 
-All business questions & answers
-
-🚀 How to Use This Project
-
-Clone the repository
-
-Import the SQL file into MySQL / PostgreSQL
-
-Run each section step-by-step
-
-Modify or extend queries to explore deeper insights
-
-📬 Contact
-
-If you'd like help turning this into a portfolio project, Power BI dashboard, or interview explanation, feel free to ask!
+All business questions & answers.
